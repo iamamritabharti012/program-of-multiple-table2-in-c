@@ -1,0 +1,13 @@
+#include<stdio.h>
+int main()
+{
+	int i,t,num;
+	printf("enter the num");
+	scanf("%d",&num);
+	for(i=1; i<=10;i++)
+	{
+		t=num*i;
+		printf("num*%d=%d\n",i,t);
+	}
+	return 0;
+}
